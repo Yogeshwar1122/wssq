@@ -77,7 +77,7 @@
     "@rollup/plugin-json": "^6.1.0",
     "@rollup/plugin-terser": "^0.4.4",
     "@rollup/plugin-typescript": "^12.1.4",
-    "@types/jsdom": "^21.1.7",
+    "@types/jsdom": "^28.0.0",
     "@types/micromatch": "^4.0.9",
     "@types/node": "^24.7.0",
     "@vitest/browser-playwright": "^4.0.18",
@@ -156,7 +156,7 @@
   },
   "optionalDependencies": {
     "canvas": "^3.2.0",
-    "jsdom": "^26.1.0"
+    "jsdom": "^28.1.0"
   },
   "lint-staged": {
     "*.{js,md,css,ts,tsx,jsx,json}": "eslint --fix",
